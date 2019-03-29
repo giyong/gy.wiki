@@ -45,7 +45,7 @@
 
 [popit](https://www.popit.kr/)
 
-https://github.com/sarojaba/awesome-devblog
+[Awesome Devblog](https://github.com/sarojaba/awesome-devblog)
 
 # 슬랙
 
