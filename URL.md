@@ -41,6 +41,12 @@
 
 [spoqa](https://spoqa.github.io/)
 
+[이상한모임](http://blog.weirdx.io/)
+
+[popit](https://www.popit.kr/)
+
+https://github.com/sarojaba/awesome-devblog
+
 # 슬랙
 
 [개발하자](devhaja.slack.com)
