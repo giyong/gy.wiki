@@ -22,6 +22,29 @@
 # ETC
 [mydevice.io](https://www.mydevice.io/)
 
+# 기술블로그
+[NAVER D2](https://d2.naver.com/home)
+
+[카카오](http://tech.kakao.com/)
+
+[우아한형제들](http://woowabros.github.io/)
+
+[티몬](https://tmondev.blog.me/)
+
+[쿠팡](https://medium.com/coupang-tech)
+
+[레진](https://tech.lezhin.com/)
+
+[LINE](https://engineering.linecorp.com/ko/blog/)
+
+[TOAST](https://meetup.toast.com/?page=1)
+
+[spoqa](https://spoqa.github.io/)
+
+# 슬랙
+
+[개발하자](devhaja.slack.com)
+
 # Book
 [TECH@NAVER_015 디자이너가 묻고 개발자가 답하는 웹 이야기](https://d2.naver.com/helloworld/8670646)
 
