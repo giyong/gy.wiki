@@ -7,6 +7,15 @@
 # Vue.js
 [vuejs guide](https://kr.vuejs.org/v2/guide/index.html)
 
+# ERD
+[aquerytool.com](http://aquerytool.com/)
+
+[vuerd-electron](https://github.com/vuerd/vuerd-electron/releases)
+
+[erdcloud.com](https://www.erdcloud.com/)
+
+[dbdiagram.io](https://dbdiagram.io/home?utm_source=holistics&utm_medium=rails_erd_blog)
+
 # ETC
 [mydevice.io](https://www.mydevice.io/)
 
