@@ -4,6 +4,9 @@
 # JavaScript
 [ES6 문법 정리](https://jsdev.kr/t/es6/2944)
 
+#jQuery
+[oscarotero.com](https://oscarotero.com/jquery/)
+
 # Vue.js
 [vuejs guide](https://kr.vuejs.org/v2/guide/index.html)
 
