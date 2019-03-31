@@ -25,6 +25,8 @@
 # ETC
 [mydevice.io](https://www.mydevice.io/)
 
+[개발자의 평생공부](http://www.zdnet.co.kr/view/?no=20170616090644)
+
 # 기술블로그
 [NAVER D2](https://d2.naver.com/home)
 
