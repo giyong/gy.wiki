@@ -66,3 +66,21 @@
 [가장 빨리 만나는 Go 언어 출간 및 원고 공개](http://pyrasis.com/private/2015/06/01/publish-go-for-the-really-impatient-book)
 
 [git](https://git-scm.com/book/ko/v2)
+
+
+
+
+스프링 부트 시큐리티
+https://wedul.site/170
+
+구글 로그인
+https://woojjang.tistory.com/15
+
+Add Google Sign-In to Your Web App
+https://developers.google.com/identity/sign-in/web
+
+참고
+https://github.com/cheese10yun/spring-security-oauth2-social
+
+AuthenticationProvider
+Authentication
