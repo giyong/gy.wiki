@@ -84,3 +84,6 @@ https://github.com/cheese10yun/spring-security-oauth2-social
 
 AuthenticationProvider
 Authentication
+
+대용량 엑셀 다운로드 참고
+https://blog.naver.com/PostView.nhn?blogId=tmondev&logNo=221388780914&redirect=Dlog
